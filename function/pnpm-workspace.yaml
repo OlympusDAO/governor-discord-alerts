@@ -14,7 +14,7 @@ overrides:
   "qs@>=6.7.0 <6.16.1": "6.16.1"
   "teeny-request>uuid@<11.1.1": "^11.1.1"
   "undici@>=6.0.0 <6.29.1": "^6.29.1"
-  "ws@>=8.0.0 <8.21.0": "^8.21.0"
+  "ws@>=8.0.0 <8.23.0": "8.23.0"
 packages:
   - "."
 preferFrozenLockfile: true

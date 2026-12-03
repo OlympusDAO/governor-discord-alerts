@@ -7,6 +7,7 @@ overrides:
   "@tootallnate/once@<2.0.1": "^2.0.1"
   "body-parser@>=2.0.0 <2.4.0": "^2.4.0"
   "cloudevents>uuid@<11.1.1": "^11.1.1"
+  "fast-xml-parser@>=5.0.0 <=5.12.0": "5.12.1"
   "fast-uri@>=3.0.0 <3.1.9": "^3.1.9"
   "gaxios>uuid@<11.1.1": "^11.1.1"
   "lodash@<4.18.0": "^4.18.0"

@@ -6,6 +6,9 @@ inputs:
     description: Install foundry toolchain if required by the project.
     required: false
     default: "false"
+  install-dependencies:
+    description: Install the workspace dependencies.
+    default: "true"
 
 runs:
   using: composite
@@ -23,5 +26,6 @@ runs:
       uses: foundry-rs/foundry-toolchain@8789b3e21e6c11b2697f5eb56eddae542f746c10 # v1.7.0
 
     - name: Install dependencies
+      if: inputs.install-dependencies == 'true'
       run: pnpm install
       shell: bash

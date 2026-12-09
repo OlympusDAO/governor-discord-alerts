@@ -17,10 +17,15 @@ jobs:
           persist-credentials: false
 
       - name: Bootstrap
+        id: bootstrap
         uses: ./.github/actions/bootstrap
+        with:
+          install-dependencies: "false"
       - name: Validate standalone function lockfile
-        run: pnpm run install:function:check
+        run: node scripts/check-function-install.mjs
       - name: Audit root workspace dependencies (fail on moderate+)
-        run: pnpm run audit
+        if: ${{ !cancelled() && steps.bootstrap.outcome == 'success' }}
+        run: pnpm audit --audit-level moderate --json
       - name: Audit function archive dependencies (fail on moderate+)
-        run: pnpm run audit:function
+        if: ${{ !cancelled() && steps.bootstrap.outcome == 'success' }}
+        run: node scripts/check-function-install.mjs --audit

@@ -3,7 +3,7 @@ engineStrict: true
 minimumReleaseAge: 10080
 nodeLinker: hoisted
 allowBuilds:
-  "protobufjs@7.6.5": true
+  "protobufjs@7.6.6": true
 overrides:
   "@grpc/grpc-js@>=1.14.0 <1.14.5": "^1.14.5"
   "@tootallnate/once@<2.0.1": "^2.0.1"
@@ -16,7 +16,7 @@ overrides:
   "js-yaml@>=3.0.0 <3.15.2": "^3.15.2"
   "js-yaml@>=4.0.0 <4.3.2": "^4.3.2"
   "lodash@<4.18.0": "^4.18.0"
-  "protobufjs@>=7.5.0 <=7.6.4": "^7.6.5"
+  "protobufjs@>=7.5.0 <=7.6.5": "^7.6.6"
   "proxy-addr@>=2.0.0 <2.0.8": "^2.0.8"
   "qs@>=6.7.0 <6.16.1": "6.16.1"
   "teeny-request>uuid@<11.1.1": "^11.1.1"
